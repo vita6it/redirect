@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/codex",
+      "destination": "https://github.com/vita8it/Xynapse/releases/latest/download/main.luau",
+      "permanent": true
+    }
+  ]
+}
